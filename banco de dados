@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS Cuidadores(
+  id serial PRIMARY KEY,
+ telefone VARCHAR(15),
+ nome VARCHAR(100) NOT NULL,
+ servico VARCHAR(100) NOT NULL, 
+ email VARCHAR(100) NOT NULL
+ );
+
+INSERT INTO cuidadores (telefone, nome, email) VALUES ('telefone', 'nome', 'email');
+
+SELECT * from cuidadores;
